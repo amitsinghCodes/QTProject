@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Business_card/">
+    <file alias="Main.qml">C:/Users/333am/Documents/Business_card/Main.qml</file>
+  </qresource>
+</RCC>
+

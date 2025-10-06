@@ -1,0 +1,5 @@
+module Business_card
+typeinfo appBusiness_card.qmltypes
+prefer :/qt/qml/Business_card/
+Main 1.0 Main.qml
+

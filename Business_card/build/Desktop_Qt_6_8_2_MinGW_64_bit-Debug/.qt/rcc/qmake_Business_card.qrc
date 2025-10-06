@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Business_card">
+    <file alias="qmldir">C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/Business_card/qmldir</file>
+  </qresource>
+</RCC>
+

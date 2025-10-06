@@ -1,0 +1,5 @@
+module qml-cpp-example2
+typeinfo appqml-cpp-example2.qmltypes
+prefer :/qt/qml/qml-cpp-example2/
+Main 1.0 Main.qml
+

@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/333am/Documents/qml-cpp-example2
+-cmake-output
+-output-file
+C:/Users/333am/Documents/qml-cpp-example2/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/.qt/qml_imports/appqml-cpp-example2_conf.cmake
+-importPath
+C:/Users/333am/Documents/qml-cpp-example2/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/QmlCppExample2
+-importPath
+C:/Users/333am/Documents/qml-cpp-example2/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.8.2/mingw_64/qml
+-qrcFiles
+C:/Users/333am/Documents/qml-cpp-example2/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/.qt/rcc/qmake_QmlCppExample2.qrc
+C:/Users/333am/Documents/qml-cpp-example2/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/.qt/rcc/appqml-cpp-example2_raw_qml_0.qrc

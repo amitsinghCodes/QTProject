@@ -1,0 +1,12 @@
+--bare
+-I
+C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug
+-I
+C:/Qt/6.8.2/mingw_64/qml
+--resource
+C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/.qt/rcc/qmake_Business_card.qrc
+--resource
+C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/.qt/rcc/appBusiness_card_raw_qml_0.qrc
+C:/Users/333am/Documents/Business_card/Main.qml
+--json
+C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug/appBusiness_card_qmllint.json

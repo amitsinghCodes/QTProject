@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/qt/qml/QmlCppExample2/">
+    <file alias="Main.qml">C:/Users/333am/Documents/qml-cpp-example2/Main.qml</file>
+    <file alias="LumberMillBlock.qml">C:/Users/333am/Documents/qml-cpp-example2/LumberMillBlock.qml</file>
+    <file alias="LumberMillBlock.qml">C:/Users/333am/Documents/qml-cpp-example2/LumberMillBlock.qml</file>
+    <file alias="assets/circular-saw.gif">C:/Users/333am/Documents/qml-cpp-example2/assets/circular-saw.gif</file>
+    <file alias="assets/built-with-qt-badge.png">C:/Users/333am/Documents/qml-cpp-example2/assets/built-with-qt-badge.png</file>
+  </qresource>
+</RCC>
+

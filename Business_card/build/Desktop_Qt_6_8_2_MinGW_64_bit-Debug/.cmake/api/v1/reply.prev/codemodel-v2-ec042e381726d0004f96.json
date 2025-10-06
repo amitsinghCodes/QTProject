@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-bcb3a6dae4b3bb8a6b71.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Business_card",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-ab79a0bb247a9eaebdd9.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-a00d3fcc7b3e8931c4b9.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-21924cebb6bd7703da81.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-a10b0091fef05e3993a8.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-ed7b9385bcf0c3663f95.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card-Debug-fc4dfd5bfe3a59b70d71.json",
+					"name" : "appBusiness_card",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_autogen-Debug-2c22384d2fa3bdb295af.json",
+					"name" : "appBusiness_card_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_autogen_timestamp_deps-Debug-0a5934e0e1e9e6dc0195.json",
+					"name" : "appBusiness_card_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_copy_qml-Debug-b2332402b34893c973c3.json",
+					"name" : "appBusiness_card_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_copy_res-Debug-f0accf956c0542895432.json",
+					"name" : "appBusiness_card_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_qmlimportscan-Debug-f8ab4e13cd4a930955ab.json",
+					"name" : "appBusiness_card_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_qmllint-Debug-406033bf75c855240af9.json",
+					"name" : "appBusiness_card_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_qmllint_json-Debug-325e887323306a1ecf03.json",
+					"name" : "appBusiness_card_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_qmllint_module-Debug-1900b7739dd161eb3db1.json",
+					"name" : "appBusiness_card_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appBusiness_card_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appBusiness_card_qmltyperegistration-Debug-637865bc06aa6bf8d409.json",
+					"name" : "appBusiness_card_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appBusiness_card_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appBusiness_card_aotstats_target-Debug-08245f5253d7dc9377ac.json",
+					"name" : "module_appBusiness_card_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/333am/Documents/Business_card/build/Desktop_Qt_6_8_2_MinGW_64_bit-Debug",
+		"source" : "C:/Users/333am/Documents/Business_card"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
